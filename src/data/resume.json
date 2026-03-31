@@ -1,0 +1,123 @@
+{
+  "basics": {
+    "name": "Muhammad Umer",
+    "title": "Data Scientist | Python & ML | Developing Intelligent AI Solutions",
+    "summary": "I am a Data Scientist with 2 years of hands-on experience in building real-world machine learning models and deriving actionable insights from data. I specialize in Python, data preprocessing, feature engineering, exploratory data analysis (EDA), and advanced ML models such as regression, classification, and clustering. I have a strong foundation in Python, along with experience in NumPy, Pandas, Seaborn, Matplotlib and Scikit Learn for Machine Learning Models Pipelines and data analysis manipulation. I am passionate about solving real-world problems with data and AI and continuously expanding my skills into ML Engineering, deployment, and advanced AI technologies to deliver smarter solutions.",
+    "location": "Lahore, Punjab, Pakistan",
+    "email": "muhammadumarbinabdulkhaliq@gmail.com",
+    "phone": "03036937172",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/muhammad-umar-ai-ml"
+      }
+    ]
+  },
+  "skills": [
+    {
+      "category": "Core",
+      "items": ["Data Science", "Scikit learn", "Python", "NumPy", "Pandas", "Seaborn", "Matplotlib"]
+    },
+    {
+      "category": "Advanced",
+      "items": ["ML Engineering", "Deployment", "Advanced AI Technologies"]
+    }
+  ],
+  "languages": [
+    { "language": "English", "proficiency": "Full Professional" },
+    { "language": "Urdu", "proficiency": "Native or Bilingual" }
+  ],
+  "certifications": [
+    "Python Certification",
+    "Data Science Foundations - Level 1",
+    "Problem Solving Certificate"
+  ],
+  "experience": [
+    {
+      "company": "AfterQuery Experts",
+      "role": "Data Science project Contributor",
+      "dates": "March 2026 - Present",
+      "duration": "1 month",
+      "location": "United States",
+      "bullets": [
+        "Accepted into AfterQuery Experts Network, a curated group of AI and data experts.",
+        "Participating in onboarding and training modules to prepare for upcoming AI, ML, and data projects."
+      ]
+    },
+    {
+      "company": "HexSoftwares",
+      "role": "Data Scientist",
+      "dates": "February 2026 - February 2026",
+      "duration": "1 month",
+      "bullets": []
+    },
+    {
+      "company": "Syntecxhub",
+      "role": "Data Scientist",
+      "dates": "January 2026 - February 2026",
+      "duration": "2 months",
+      "bullets": []
+    },
+    {
+      "company": "Sysslan IT Solutions",
+      "role": "Data Scientist",
+      "dates": "January 2026 - January 2026",
+      "duration": "1 month",
+      "bullets": [
+        "Designed and implemented regression, classification, and clustering models for various real-world datasets.",
+        "Built end-to-end machine learning pipelines, including data cleaning, feature engineering, model training, and performance evaluation.",
+        "Performed extensive data preprocessing (handling missing values, scaling, encoding categorical features, outlier treatment).",
+        "Developed predictive models such as Salary Prediction (Regression), Credit Fraud Detection (Classification), and Customer Segmentation (Clustering).",
+        "Optimized models using cross-validation, hyperparameter tuning, and metric analysis (Accuracy, F1-Score, RMSE, Silhouette Score)."
+      ]
+    },
+    {
+      "company": "CodeAlpha",
+      "role": "Data Scientist",
+      "dates": "December 2025 - January 2026",
+      "duration": "2 months",
+      "location": "Lahore",
+      "bullets": [
+        "Developed a salary prediction model using regression techniques",
+        "Built a credit card fraud detection model using classification & anomaly detection",
+        "Worked on multiple classification models (Logistic Regression, Random Forest, SVM, etc.)",
+        "Performed data preprocessing, feature engineering, and model evaluation",
+        "Used tools like Python, Pandas, NumPy, Scikit-Learn, Matplotlib"
+      ]
+    },
+    {
+      "company": "Al Bahria Institute",
+      "role": "Data Analyst",
+      "dates": "June 2025 - July 2025",
+      "duration": "2 months",
+      "location": "Lahore, Punjab, Pakistan",
+      "bullets": []
+    }
+  ],
+  "education": [
+    {
+      "institution": "Punjab Group Of Colleges",
+      "degree": "Intermediate in computer science",
+      "field": "Computer Science",
+      "dates": "August 2025 - July 2026"
+    },
+    {
+      "institution": "Unique Academy",
+      "degree": "Matric",
+      "field": "Computer Science",
+      "dates": "March 2024 - October 2025"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Predictive Modeling",
+      "context": "Developed Salary Prediction and Credit Fraud Detection models.",
+      "metrics": ["Accuracy", "F1-Score", "RMSE", "Silhouette Score"]
+    },
+    {
+      "title": "ML Pipelines",
+      "context": "Built end-to-end pipelines including data cleaning and feature engineering."
+    }
+  ],
+  "extra": []
+}
